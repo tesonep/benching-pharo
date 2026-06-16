@@ -1,11 +1,16 @@
 import csv
 import matplotlib.pyplot as plt
 import collections
+import os
 
 def processFile(file_path):
     # Initialize an empty list to store the data
     data = []
     temp_file = '/tmp/temp.data'
+    
+    if os.path.exists(file_path) == False:
+        print(f'Skipping {file_path}. File does not exists')
+        return
     
     # Open the input file and read its contents
     with open(file_path, 'r') as file:
