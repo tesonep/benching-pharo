@@ -10,12 +10,12 @@ benchmark_suites:
         # Another adapter could be PlainSecondsLog
         gauge_adapter: Time
         command: |-
-            Bloc.image eval "%(benchmark)s new run"
+            Bloc.image eval "VeritasBloc new run%(benchmark)s."
         input_sizes: [1]
         invocations: 30
         benchmarks:
-            - 'VeritasBlocBoxWindmill'
-            - 'VeritasBlocBoidsSkyTriangle'
+            - 'BoidsSkyCase'
+            - 'BoxWindmillBlocCase'
 
 executors:
     pharo-10:

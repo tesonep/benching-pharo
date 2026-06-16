@@ -27,7 +27,7 @@ popd
 # Create other Veritas images
 mkdir veritas
 pushd veritas
-../PharoVeritasBenchSuite/scripts/installPharoImages.sh
+../PharoVeritasBenchSuite/scripts/installPharo14Images.sh
 popd
 
 # Get benchmarked vms
