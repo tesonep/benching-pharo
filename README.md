@@ -12,6 +12,8 @@ Then install the dependencies: rebench and matplotlib.
 ```bash
 pip install rebench
 pip install matplotlib
+pip install scikit-learn
+pip install pandas
 ```
 # To Run
 
