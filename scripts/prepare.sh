@@ -28,6 +28,8 @@ popd
 mkdir veritas
 pushd veritas
 ../PharoVeritasBenchSuite/scripts/installPharo14Images.sh
+echo "Generating Dataframe dataset"
+python $SCRIPT_DIR/generateDatasets.py
 popd
 
 # Get benchmarked vms

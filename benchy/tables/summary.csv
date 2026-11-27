@@ -1,0 +1,12 @@
+,,,pharo-10,,pharo-12,,
+suite,benchmark,unit,avg,stddev,avg,stddev,speedup
+Bloc,BoidsSkyCase,ms,592.67,21.96,521.00,80.49,1.1376
+Bloc,BoxWindmillBlocCase,ms,543.67,83.85,567.33,53.75,0.9583
+Cormas,VeritasCormas,ms,32743.33,13472.12,29304.00,346.69,1.1174
+Empty,ImageLoading,ms,366.67,15.83,354.00,26.08,1.0358
+HoneyGinger,VeritasHoneyGinger,ms,22418.00,434.40,22799.33,652.43,0.9833
+Microdown,VeritasMicrodown,ms,2189.67,98.45,2068.67,88.31,1.0585
+PharoCore,Kernel-Extended-Tests,ms,6000.33,499.89,7261.33,352.38,0.8263
+PharoCore,Kernel-Tests,ms,15602.33,677.56,15497.00,508.87,1.0068
+PharoCore,OpalCompiler-Tests,ms,3122.33,115.06,3095.67,151.72,1.0086
+PharoCore,ThreadedFFI-Tests,ms,538.00,84.54,643.00,50.86,0.8367
