@@ -12,3 +12,4 @@ rebench -D $SCRIPT_DIR/../honeyGinger.rebench
 rebench -D $SCRIPT_DIR/../microdown.rebench
 
 python $SCRIPT_DIR/generatePlots.py
+python $SCRIPT_DIR/generateTable.py
